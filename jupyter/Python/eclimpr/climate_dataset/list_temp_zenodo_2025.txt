@@ -1,0 +1,13 @@
+2m_temperature_2025-04-01_2025-04-30_day_max.nc  
+2m_temperature_2025-04-01_2025-04-30_day_min.nc
+2m_temperature_2025-04-01_2025-04-30_day_mean.nc
+2m_temperature_2025-05-01_2025-05-31_day_max.nc  
+2m_temperature_2025-05-01_2025-05-31_day_min.nc
+2m_temperature_2025-05-01_2025-05-31_day_mean.nc
+2m_temperature_2025-06-01_2025-06-30_day_max.nc  
+2m_temperature_2025-06-01_2025-06-30_day_min.nc
+2m_temperature_2025-06-01_2025-06-30_day_mean.nc
+2m_temperature_2025-07-01_2025-07-31_day_max.nc  
+2m_temperature_2025-07-01_2025-07-31_day_min.nc
+2m_temperature_2025-07-01_2025-07-31_day_mean.nc
+
