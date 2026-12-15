@@ -1,0 +1,13 @@
+2m_temperature_2024-09-01_2024-09-30_day_max.nc  
+2m_temperature_2024-09-01_2024-09-30_day_min.nc
+2m_temperature_2024-09-01_2024-09-30_day_mean.nc
+2m_temperature_2024-10-01_2024-10-31_day_max.nc  
+2m_temperature_2024-10-01_2024-10-31_day_min.nc
+2m_temperature_2024-10-01_2024-10-31_day_mean.nc
+2m_temperature_2024-11-01_2024-11-30_day_max.nc  
+2m_temperature_2024-11-01_2024-11-30_day_min.nc
+2m_temperature_2024-11-01_2024-11-30_day_mean.nc
+2m_temperature_2024-12-01_2024-12-31_day_max.nc  
+2m_temperature_2024-12-01_2024-12-31_day_min.nc
+2m_temperature_2024-12-01_2024-12-31_day_mean.nc
+
